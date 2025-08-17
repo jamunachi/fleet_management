@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-08-15 02:00:34.275779",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9gho",
+  "amended_from",
+  "status",
+  "naming_series",
+  "external_contract_id",
+  "effective_date",
+  "expiry_date",
+  "column_break_uzvz",
+  "party",
+  "party_type",
+  "party_name",
+  "contract_section",
+  "contract_scope",
+  "contract_vehicle_list",
+  "terms_section",
+  "service_responsibility",
+  "insurance_liability"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9gho",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "External Vehicle Contract",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "external_contract_id",
+   "fieldtype": "Data",
+   "label": "External Contract ID"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date"
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiery Date"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "VC-CONTRACT-.YYYY.-"
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Link",
+   "label": "Party",
+   "options": "Fleet Party"
+  },
+  {
+   "fetch_from": "party.party_name",
+   "fieldname": "party_name",
+   "fieldtype": "Data",
+   "label": "Party Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "party.party_type",
+   "fieldname": "party_type",
+   "fieldtype": "Data",
+   "label": "Party Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uzvz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nActive\nSuspended\nExpired"
+  },
+  {
+   "fieldname": "contract_section",
+   "fieldtype": "Section Break",
+   "label": "Contract"
+  },
+  {
+   "fieldname": "contract_scope",
+   "fieldtype": "Select",
+   "label": "Contract Scope",
+   "options": "\nRental\nOperation\nTransport Agreement\nSubcontract"
+  },
+  {
+   "fieldname": "contract_vehicle_list",
+   "fieldtype": "Table",
+   "label": "Contract Vehicle List",
+   "options": "Contract Vehicle List"
+  },
+  {
+   "fieldname": "terms_section",
+   "fieldtype": "Section Break",
+   "label": "Terms"
+  },
+  {
+   "fieldname": "service_responsibility",
+   "fieldtype": "Small Text",
+   "label": "Service Responsibility"
+  },
+  {
+   "fieldname": "insurance_liability",
+   "fieldtype": "Small Text",
+   "label": "Insurance Liability"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-15 03:32:32.808610",
+ "modified_by": "Administrator",
+ "module": "Fleet Management",
+ "name": "External Vehicle Contract",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1
+}

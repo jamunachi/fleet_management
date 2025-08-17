@@ -1,0 +1,128 @@
+{
+ "actions": [],
+ "autoname": "format:VRemote-{vehicle_id}-{date}",
+ "creation": "2025-08-11 20:46:03.851958",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ixfc",
+  "amended_from",
+  "status",
+  "vehicle_id",
+  "get_location",
+  "column_break_hmag",
+  "date",
+  "speed",
+  "action",
+  "section_break_gjvx",
+  "column_break_nsbj",
+  "geolocation_nxuc"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ixfc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Remote Control Log",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "depends_on": "vehicle_id",
+   "fieldname": "get_location",
+   "fieldtype": "Button",
+   "label": "Get Location"
+  },
+  {
+   "depends_on": "vehicle_id",
+   "fieldname": "speed",
+   "fieldtype": "Data",
+   "label": "Speed",
+   "read_only": 1
+  },
+  {
+   "depends_on": "vehicle_id",
+   "fieldname": "action",
+   "fieldtype": "Select",
+   "label": "Action",
+   "options": "\ncut-off petrol/electricity"
+  },
+  {
+   "fieldname": "section_break_gjvx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "vehicle_id",
+   "fieldname": "geolocation_nxuc",
+   "fieldtype": "Geolocation",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "\nExecuted\nSuccesd\nFaild"
+  },
+  {
+   "default": "Now",
+   "fieldname": "date",
+   "fieldtype": "Datetime",
+   "label": "Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "vehicle_id",
+   "fieldtype": "Link",
+   "label": "Vehicle ID",
+   "options": "Fleet Vehicle"
+  },
+  {
+   "fieldname": "column_break_hmag",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nsbj",
+   "fieldtype": "Column Break",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-16 18:23:20.862351",
+ "modified_by": "Administrator",
+ "module": "Fleet Management",
+ "name": "Remote Control Log",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
